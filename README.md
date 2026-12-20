@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Halo, saya Asrorymous
 
-<!--
-**asrorymous/asrorymous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technology Enthusiast | Desktop & Offline Applications
 
-Here are some ideas to get you started:
+Saya senang mengeksplorasi teknologi dan membuat aplikasi, khususnya Desktop Applications yang dapat digunakan secara offline.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Bagi saya, membuat aplikasi bukan sekadar menulis kode, tetapi juga tentang belajar, bereksperimen, memecahkan masalah, dan mengubah ide menjadi sesuatu yang bermanfaat.
+
+---
+
+## 🖥️ Things I Enjoy
+
+- Desktop Application Development
+- Offline-First Applications
+- Database Management
+- Exploring New Technologies
+- Building Practical Software
+
+---
+
+## 🚀 Featured Project
+
+### 📋 Administrasi Kepegawaian
+
+Aplikasi desktop untuk membantu sekolah dan madrasah mengelola administrasi serta data kepegawaian dengan lebih mudah.
+
+**Tech Stack**
+
+`Electron` · `Vite` · `JavaScript` · `SQLite`
+
+**Get the Application**
+
+[Lihat Halaman Rilis →](https://github.com/asrorymous/kepegawaian-releases)
+
+---
+
+## 🌱 Currently
+
+Terus belajar, bereksperimen, dan menikmati proses membuat aplikasi yang bermanfaat.
+
+---
+
+*Built with curiosity, patience, and a love for technology.*
