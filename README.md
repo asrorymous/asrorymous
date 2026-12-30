@@ -22,7 +22,21 @@ Bagi saya, membuat aplikasi bukan sekadar menulis kode, tetapi juga tentang bela
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Projects
+
+### 💰 Pembayaran Sekolah
+
+Aplikasi desktop offline untuk pembayaran sekolah & madrasah — siswa, tagihan, pembayaran, keringanan, pengeluaran, dan laporan.
+
+**Tech Stack**
+
+`Electron` · `React` · `TypeScript` · `SQLite` · `Tailwind`
+
+**Get the Application**
+
+[Lihat Halaman Rilis →](https://github.com/asrorymous/pembayaran-sekolah-releases)
+
+---
 
 ### 📋 Administrasi Kepegawaian
 
@@ -44,4 +58,4 @@ Terus belajar, bereksperimen, dan menikmati proses membuat aplikasi yang bermanf
 
 ---
 
-*Built with curiosity, patience, and a love for technology.*
+_Built with curiosity, patience, and a love for technology._
